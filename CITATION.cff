@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this software and the original Kiva dataset separately."
+title: "Campaign duration and overlap-based competition on Kiva"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Hamam
+    given-names: H.
+    orcid: "https://orcid.org/0000-0002-5320-1012"
+repository-code: "https://github.com/hamamh66/kiva-overlap-duration"
