@@ -1,1 +1,20 @@
-{"title":"Campaign duration and overlap-based competition on Kiva","description":"Reproducible Python analysis of 549,130 funded Kiva loans. Includes an exact population counterexample, repayment coding sensitivity, calendar permutations and calibrated simulations of funding duration. Aggregate outputs accompany the code. The original loan data are available separately from Kiva on Kaggle.","creators":[{"name":"Hamam, H.","orcid":"0000-0002-5320-1012"}],"upload_type":"software","license":"MIT","keywords":["crowdfunding","Kiva","duration analysis","competition","measurement"]}
+{
+  "title": "Campaign duration and overlap-based competition on Kiva",
+  "description": "Reproducible Python analysis of 549,130 funded Kiva loans. Includes an exact population counterexample, repayment coding sensitivity, calendar permutations and calibrated simulations of funding duration. Aggregate outputs accompany the code. The original loan data are available separately from Kiva on Kaggle. Version 2 adds paired fixed and funding-stopped windows at six horizons, subgroup results for 15 sectors, five countries and four years, and 6,000 independent simulation draws including positive controls.",
+  "creators": [
+    {
+      "name": "Hamam, H.",
+      "orcid": "0000-0002-5320-1012"
+    }
+  ],
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": [
+    "crowdfunding",
+    "Kiva",
+    "duration analysis",
+    "competition",
+    "measurement"
+  ],
+  "version": "2.0.0"
+}

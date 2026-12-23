@@ -1,0 +1,155 @@
+numpy 2.3.5 | pandas 2.2.3
+SHA256 of kiva_loans.csv: b20efc20de600b27608d69fe07e728b00a075c3db29849e146b717098f778d92
+Expected               : b20efc20de600b27608d69fe07e728b00a075c3db29849e146b717098f778d92
+Loaded 671,205 rows in 1 s
+Rows 671,205 | missing funding time 48,331 | retained 622,873
+Posting dates from 2014-01-01 04:49:26+00:00 to 2017-07-26 06:31:46+00:00
+Sectors 15 | longest duration (days) 421
+Overlap counts verified against direct enumeration for 100 random loans.
+Focal loans 549,130 | cells 555 | same-day 11,103 | mean days 14.941
+          mean     raw  within  adjusted
+K    2581.7370  0.5431  0.7168    0.6905
+A    1339.3734  0.1283  0.0361    0.0323
+Am   1230.5094  0.1329  0.0312    0.0255
+N    1242.3636  0.6542  0.7180    0.6918
+W7    578.6060  0.0810  0.0923    0.0916
+W14  1141.5559  0.0802  0.1167    0.1235
+W30  2430.1338  0.0679  0.0964    0.0993
+Share of counted rivals that start after the focal posting date: 0.4812
+Raw r without same-day loans: {'K': 0.542, 'A': 0.1175}
+Within-cell slope of K on D: 86.1 rivals per extra day | mean same-sector postings per day in the focal cell: 81.9
+draw  1/20  within r: K 0.71866  A -0.00029  N 0.71955
+draw  2/20  within r: K 0.71863  A -0.00179  N 0.71947
+draw  3/20  within r: K 0.71846  A -0.00039  N 0.71951
+draw  4/20  within r: K 0.71867  A -0.00121  N 0.71961
+draw  5/20  within r: K 0.71869  A -0.00017  N 0.71945
+draw  6/20  within r: K 0.71872  A +0.00385  N 0.71963
+draw  7/20  within r: K 0.71862  A -0.00054  N 0.71954
+draw  8/20  within r: K 0.71869  A -0.00059  N 0.71930
+draw  9/20  within r: K 0.71870  A +0.00045  N 0.71955
+draw 10/20  within r: K 0.71864  A -0.00008  N 0.71959
+draw 11/20  within r: K 0.71881  A -0.00015  N 0.71962
+draw 12/20  within r: K 0.71862  A -0.00167  N 0.71953
+draw 13/20  within r: K 0.71864  A -0.00226  N 0.71956
+draw 14/20  within r: K 0.71856  A -0.00121  N 0.71953
+draw 15/20  within r: K 0.71861  A -0.00085  N 0.71966
+draw 16/20  within r: K 0.71863  A -0.00118  N 0.71958
+draw 17/20  within r: K 0.71853  A +0.00169  N 0.71943
+draw 18/20  within r: K 0.71862  A +0.00042  N 0.71950
+draw 19/20  within r: K 0.71857  A -0.00187  N 0.71958
+draw 20/20  within r: K 0.71869  A -0.00238  N 0.71947
+            K        A        N      W30
+mean  0.71864 -0.00051  0.71953  0.00027
+min   0.71846 -0.00238  0.71930 -0.00214
+max   0.71881  0.00385  0.71966  0.00374
+Slopes b(0.5), b(0.1), b(0.9): [0.119218, 0.085457, 0.058056]
+Population coefficients on 1, F, Z, K, FK, ZK: [ 1.864720e-01  1.055000e-03  1.130776e+00  1.192180e-01 -3.376100e-02
+ -6.116200e-02]
+Cov(D,K) within each type: [16.    5.76  5.76]
+Focal loans without recorded borrower gender (excluded from regressions): 3052
+Regression sample 546,078 loans, 555 cells; within R2 of controls only: 0.202
+
+Coefficient after adding the measure, divided by coefficient before (1 = unchanged):
+                        K      A     Am    W30
+LnLoanAmount        0.596  1.002  0.999  1.000
+LnLoanTerm          0.772  0.998  0.999  0.997
+IrregularRepayment  0.368  0.996  0.999  0.991
+Group               0.601  1.013  1.000  0.980
+Female              0.552  0.998  1.000  0.993
+
+Within R2 with the measure added: {'K': 0.582, 'A': 0.203, 'Am': 0.203, 'W30': 0.21}
+
+Change in each attribute slope per 1 SD of the measure (interaction x SD):
+                         K       A      Am     W30
+LnLoanAmount       -0.0765  0.0063  0.0056  0.0087
+LnLoanTerm          0.3199  0.0436  0.0391  0.0957
+IrregularRepayment  0.3723  0.0479  0.0496  0.0503
+Group               0.2400  0.0796  0.0730  0.1223
+Female              0.0619 -0.0073 -0.0048 -0.0277
+
+Interaction t statistics (cell-clustered):
+                       K    A   Am  W30
+LnLoanAmount        -8.9  0.7  0.6  0.9
+LnLoanTerm           8.5  1.2  1.1  2.9
+IrregularRepayment  16.7  2.8  2.9  3.2
+Group               10.9  4.0  3.7  5.7
+Female               4.4 -0.6 -0.4 -2.1
+
+Baseline slopes before adding any measure:
+LnLoanAmount          0.2276
+LnLoanTerm            0.3352
+IrregularRepayment   -0.2999
+Group                -0.1245
+Female               -0.2572
+repayment_interval
+monthly      272230
+irregular    218832
+bullet        54435
+weekly          581
+Name: count, dtype: int64
+           coding  count  baseline  K_ratio  K_inter_per_sd  A_ratio  A_inter_per_sd
+        irregular 218832  -0.29995  0.36769         0.37226  0.99650         0.04786
+monthly_or_bullet 326665   0.29476  0.36199        -0.37137  0.99641        -0.04577
+Illustrative slope before and after adding M: 1.0 1.4999999999999998
+Generating slopes: {'LnLoanAmount': 0.2253, 'LnLoanTerm': 0.3272, 'IrregularRepayment': -0.2787, 'Group': -0.1296, 'Female': -0.2619}
+draw  1/20  r(Y,K) 0.612  term x K per SD -0.0797 (t -5.1)  term x A per SD -0.0008 (t -0.4)
+draw  2/20  r(Y,K) 0.611  term x K per SD -0.1091 (t -6.7)  term x A per SD -0.0023 (t -0.9)
+draw  3/20  r(Y,K) 0.609  term x K per SD -0.0939 (t -4.7)  term x A per SD +0.0021 (t +0.9)
+draw  4/20  r(Y,K) 0.613  term x K per SD -0.1002 (t -6.5)  term x A per SD +0.0016 (t +0.6)
+draw  5/20  r(Y,K) 0.612  term x K per SD -0.1048 (t -6.6)  term x A per SD +0.0013 (t +0.5)
+draw  6/20  r(Y,K) 0.616  term x K per SD -0.0873 (t -6.9)  term x A per SD -0.0004 (t -0.1)
+draw  7/20  r(Y,K) 0.612  term x K per SD -0.0804 (t -5.4)  term x A per SD -0.0040 (t -1.4)
+draw  8/20  r(Y,K) 0.614  term x K per SD -0.1151 (t -6.4)  term x A per SD +0.0014 (t +0.6)
+draw  9/20  r(Y,K) 0.612  term x K per SD -0.1078 (t -7.2)  term x A per SD -0.0014 (t -0.6)
+draw 10/20  r(Y,K) 0.612  term x K per SD -0.0879 (t -6.7)  term x A per SD +0.0033 (t +1.4)
+draw 11/20  r(Y,K) 0.611  term x K per SD -0.0934 (t -6.6)  term x A per SD +0.0008 (t +0.3)
+draw 12/20  r(Y,K) 0.614  term x K per SD -0.0798 (t -3.9)  term x A per SD +0.0015 (t +0.5)
+draw 13/20  r(Y,K) 0.608  term x K per SD -0.1073 (t -5.6)  term x A per SD -0.0026 (t -1.0)
+draw 14/20  r(Y,K) 0.613  term x K per SD -0.0912 (t -4.8)  term x A per SD +0.0023 (t +1.0)
+draw 15/20  r(Y,K) 0.614  term x K per SD -0.1006 (t -7.2)  term x A per SD +0.0014 (t +0.6)
+draw 16/20  r(Y,K) 0.615  term x K per SD -0.0914 (t -7.9)  term x A per SD +0.0030 (t +1.1)
+draw 17/20  r(Y,K) 0.613  term x K per SD -0.0731 (t -3.8)  term x A per SD +0.0007 (t +0.3)
+draw 18/20  r(Y,K) 0.609  term x K per SD -0.0958 (t -4.8)  term x A per SD +0.0038 (t +1.4)
+draw 19/20  r(Y,K) 0.614  term x K per SD -0.0560 (t -4.6)  term x A per SD +0.0029 (t +1.1)
+draw 20/20  r(Y,K) 0.611  term x K per SD -0.1108 (t -8.9)  term x A per SD +0.0009 (t +0.4)
+
+Calibrated null, 20 draws:
+                              mean     min      max
+r_K                         0.6122  0.6076   0.6159
+r_A                         0.0045  0.0026   0.0065
+r2_K                        0.4586  0.4542   0.4626
+ratio_K_LnLoanAmount        0.6887  0.6832   0.6931
+int_K_LnLoanAmount         -0.0624 -0.0761  -0.0473
+t_K_LnLoanAmount           -3.0224 -3.8686  -1.8399
+ratio_K_LnLoanTerm          0.6931  0.6857   0.7019
+int_K_LnLoanTerm           -0.0933 -0.1151  -0.0560
+t_K_LnLoanTerm             -6.0112 -8.9095  -3.7760
+ratio_K_IrregularRepayment  0.6839  0.6750   0.6935
+int_K_IrregularRepayment    0.1485  0.1022   0.1831
+t_K_IrregularRepayment      7.3600  4.9158  10.2809
+ratio_K_Group               0.7434  0.7077   0.7674
+int_K_Group                 0.0422  0.0010   0.0625
+t_K_Group                   1.6579  0.0362   4.2403
+ratio_K_Female              0.6566  0.6460   0.6644
+int_K_Female                0.1047  0.0861   0.1212
+t_K_Female                  6.4975  3.5539   8.4757
+r2_A                        0.1934  0.1915   0.1952
+ratio_A_LnLoanAmount        0.9999  0.9997   1.0002
+int_A_LnLoanAmount          0.0010 -0.0009   0.0033
+t_A_LnLoanAmount            0.7800 -0.7528   2.4580
+ratio_A_LnLoanTerm          1.0000  1.0000   1.0001
+int_A_LnLoanTerm            0.0008 -0.0040   0.0038
+t_A_LnLoanTerm              0.3222 -1.4008   1.4449
+ratio_A_IrregularRepayment  1.0002  0.9998   1.0005
+int_A_IrregularRepayment   -0.0011 -0.0045   0.0045
+t_A_IrregularRepayment     -0.4613 -2.1538   1.9948
+ratio_A_Group               0.9997  0.9992   1.0004
+int_A_Group                -0.0014 -0.0102   0.0021
+t_A_Group                  -0.4567 -3.1268   0.6359
+ratio_A_Female              1.0002  0.9998   1.0005
+int_A_Female               -0.0015 -0.0058   0.0019
+t_A_Female                 -0.6892 -2.6239   0.8473
+Largest absolute mean interaction with A: 0.001508995885931165
+Largest absolute individual t with A: 3.1268277174522545
+
+Saved kiva_results/results.json kiva_results/permutations.csv kiva_results/calibrated_null.csv
